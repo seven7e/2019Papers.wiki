@@ -23,7 +23,7 @@ In recent years, the emerging concepts of Blockchain and Smart Contract have bee
 ===Basic Idea===
 // some general statement about blockchain-based software engineering
 
-===Case Study: Blockchain-based Continuous Integration System Or Package Manager===
+===Case Study: Blockchain-based Continuous Integration System or Package Manager===
 //or others
 
 ==Software Tools: Libraries, Toolkits, and Environments==
